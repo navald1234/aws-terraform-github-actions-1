@@ -1,13 +1,11 @@
+
 #############################################################
 # AWS
 #############################################################
 
 variable "aws_region" {
-
-  type = string
-
+  type    = string
   default = "eu-north-1"
-
 }
 
 #############################################################
@@ -15,9 +13,7 @@ variable "aws_region" {
 #############################################################
 
 variable "environment" {
-
   type = string
-
 }
 
 #############################################################
@@ -25,9 +21,7 @@ variable "environment" {
 #############################################################
 
 variable "project_name" {
-
   type = string
-
 }
 
 #############################################################
@@ -35,37 +29,42 @@ variable "project_name" {
 #############################################################
 
 variable "github_owner" {
-
   type = string
-
 }
 
 variable "terraform_repository" {
-
+  description = "GitHub repository for Terraform infrastructure"
+  type        = string
 }
 
 variable "frontend_repository" {
-
+  description = "GitHub repository for frontend deployment"
+  type        = string
 }
 
 variable "backend_repository" {
-
+  description = "GitHub repository for backend deployment"
+  type        = string
 }
 
-variable "github_branch" {
+#############################################################
+# BRANCHES
+#############################################################
 
+variable "github_branch" {
+  type = string
 }
 
 variable "terraform_branch" {
-
+  type = string
 }
 
 variable "frontend_branch" {
-
+  type = string
 }
 
 variable "backend_branch" {
-
+  type = string
 }
 
 #############################################################
@@ -73,9 +72,6 @@ variable "backend_branch" {
 #############################################################
 
 variable "github_environment" {
-
   description = "GitHub Environment Name"
-
-  type = string
-
+  type        = string
 }
