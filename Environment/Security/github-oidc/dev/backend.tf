@@ -1,0 +1,15 @@
+terraform {
+
+  backend "s3" {
+
+    bucket = "terraform-backend-tfstate-day-05"
+
+    key = "security/github-oidc/terraform.tfstate"
+
+    region = "eu-north-1"
+
+    encrypt = true
+
+    use_lockfile = false
+  }
+}
