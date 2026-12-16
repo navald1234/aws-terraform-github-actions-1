@@ -48,8 +48,8 @@ module "terraform_role" {
 
   policy_template_file = "../../../../Modules/Security/github-oidc/github-oidc-role/templates/terraform-policy.json"
 
-  github_owner_id      = "157500722"
-  github_repository_id = "1456402614"
+  github_owner_id      = "191579386"
+  github_repository_id = "1499121219"
 
   backend_branch   = var.backend_branch
   terraform_branch = var.terraform_branch
@@ -84,8 +84,8 @@ module "frontend_role" {
   terraform_branch = var.terraform_branch
   frontend_branch  = var.frontend_branch
 
-  github_owner_id      = "157500722"
-  github_repository_id = "1456402614"
+  github_owner_id      = "191579386"
+  github_repository_id = "1498968259"
 
   github_branch = var.github_branch
 
@@ -119,8 +119,8 @@ module "backend_role" {
   frontend_branch  = var.frontend_branch
 
 
-  github_owner_id      = "157500722"
-  github_repository_id = "1456402614"
+  github_owner_id      = "191579386"
+  github_repository_id = "1498968813"
   github_branch        = var.github_branch
 
   github_environment = var.github_environment
