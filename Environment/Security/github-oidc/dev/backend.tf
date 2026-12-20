@@ -10,6 +10,6 @@ terraform {
 
     encrypt = true
 
-    use_lockfile = false
+   use_lockfile = true
   }
 }
